@@ -75,13 +75,6 @@ constexpr Length<R>::operator T() const {
     return static_cast<T>(value);
 }
 
-/*
-template<Ratio R>
-constexpr std::ostream& operator<<(std::ostream& str, const Length<R>& len) {
-    str << (len.value * static_cast<double>(R::num)) / static_cast<double>(R::den) << "m";
-    return str;
-}*/
-
 template<Ratio R>
 template<Ratio O>
 constexpr Length<O> Length<R>::in() const {
